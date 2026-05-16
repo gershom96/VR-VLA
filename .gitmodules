@@ -1,0 +1,4 @@
+[submodule "third_party/omnivla"]
+	path = third_party/omnivla
+	url = https://github.com/gershom96/omnivla
+	branch = vr-vla
